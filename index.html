@@ -36,9 +36,11 @@ header h1 {
 .product-image {
     flex: 1 1 400px;
     text-align: left;
+    padding-top: 10px;
+    padding-right: 25px;
 }
 .product-image img {
-    max-width: 80%;
+    max-width: 85%;
     height: auto;
     border: 1px solid #ddd;
 }
@@ -46,6 +48,13 @@ header h1 {
     flex: 1 1 400px;
     padding: 0 20px;
 }
+  
+.product-sold-out {
+    color: #e1007d;
+    margin-bottom: 10px;
+    margin-top:10px;
+}
+  
 .product-title {
     font-size: 24px;
     font-weight: bold;
@@ -96,10 +105,11 @@ a {
 </header>
 <div class="container">
     <div class="product-image">
-        <img style="width=600px;" src="https://i.postimg.cc/qMZPHtT6/product-img02.png" alt="Product Image">
+        <img style="width:600px; marigin-top:15px;" src="https://i.postimg.cc/qMZPHtT6/product-img02.png" alt="Product Image">
     </div>
     <div class="product-details">
-        <div class="product-title">THREEPPY Aroma Diffuser</div>
+      <div class="product-sold-out"><strong><u>This product has been sold out.</u></strong></div><br>
+       <div class="product-title">THREEPPY Aroma Diffuser</div>
       <div class="product-subtitle"><strong>[Four Scents: Blossom, Poetry, Utopia, Silence]</strong></div><br>
       <div class="price"><span style="font-size:28px; margin-top:20px;margin-bottom:20px;">$3.</span>75</div>
         <div class="product-policies text-sm rte" style="font-weight:200;margin-bottom:20px;">Tax included and <u>shipping</u> calculated at checkout.</div>
